@@ -1,4 +1,4 @@
-# research-skills
+# Research-Skills
 
 Claude Code skills for scientific research, adapted from
 [mattpocock/skills](https://github.com/mattpocock/skills).
