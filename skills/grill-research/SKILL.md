@@ -1,11 +1,9 @@
 ---
 name: grill-research
-description: Interview the user about a research plan, derivation or numerical method until every open decision is settled, updating the project glossary along the way.
+description: Interview the user about a research plan, derivation or numerical method until every open decision is settled, without writing any files.
 argument-hint: "The plan, derivation or method to question"
 disable-model-invocation: true
 ---
-
-First call the Skill tool with "glossary", and follow it throughout the interview: write each term or convention to `GLOSSARY.md` as soon as the user settles it.
 
 Interview the user until you both understand the plan the same way.
 
@@ -46,4 +44,4 @@ When the user's description disagrees with the code or a paper, show both and as
 
 The interview is done when each item above is settled or ruled out as not applicable, and no question remains open. Then summarize the decisions, the assumptions, and anything unverified, and ask the user to confirm the summary.
 
-During the interview, write only to `GLOSSARY.md` and `docs/decisions/`. Changes to code need the user's separate agreement to that specific change.
+During the interview, do not write or change any files, including `GLOSSARY.md` and `docs/decisions/`. Changes to code need the user's separate agreement to that specific change.

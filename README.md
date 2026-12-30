@@ -5,7 +5,8 @@ Claude Code skills for scientific research, adapted from
 
 | Skill | Who starts it | What it does | Adapted from |
 |---|---|---|---|
-| `grill-research` | you | Interviews you about a research plan and updates the glossary | `grill-with-docs`, `grilling` |
+| `grill-research` | you | Interviews you about a research plan, without writing any files | `grilling` |
+| `grill-research-with-docs` | you | The same interview, and updates the glossary and decision records | `grill-with-docs`, `grilling` |
 | `glossary` | you or Claude | Maintains `GLOSSARY.md` and records choices of method | `domain-modeling` |
 | `wait-what` | you | Re-explains the last message in plain words | `wait-what` |
 
